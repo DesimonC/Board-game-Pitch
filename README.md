@@ -14,7 +14,7 @@ A responsive presentation website for Space Station and City Rescue. Open `index
 
 City artwork: `DesimonC/City-Rescue/assets/boards/*.svg`. Space Station source: `DesimonC/Spacestation-v3/playtest`. Screenshots captured from the live playable prototypes on 7 December 2026. The pitch was updated on 19 December 2026 to describe the shared game design and the numbered red-case spinner and rating mechanic committed to both game repositories. Live deployments may lag behind repository updates.
 
-Both games are themed editions of one shared game design: the core rules, movement, assignments, upgrade mechanics, case resolution, equivalent rewards and penalties, and winning objective are the same in the design. Artwork, place names, thematic terminology and currency presentation vary. The pitch describes the shared design rather than certifying live-build parity. No validated age, game duration, manufacturing cost, sales or market claims are included.
+Both games are themed editions of one shared game design: the core rules, movement, assignments, upgrade mechanics, case resolution, equivalent rewards and penalties, and winning objective are the same in the design. Artwork, place names, thematic terminology and currency presentation vary. The pitch describes the shared design rather than certifying live-build parity. The proposed physical editions target ages 7 to adult and 2–6 players. These are design targets pending age-suitability and six-player balance testing; current digital prototypes offer up to four players depending on mode. No validated age, game duration, manufacturing cost, sales or market claims are included.
 
 ## Updating
 
